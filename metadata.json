@@ -1,0 +1,6 @@
+{
+  "name": "Pixeldale",
+  "description": "An 8-bit open-world survival adventure with secrets, retro quests, dynamic crafting, and a day-night monster cycle optimized for Chromebooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
